@@ -58,7 +58,7 @@ else()
 
 endif()
 
-target_sources("${CMAKE_PROJECT_NAME}" PRIVATE ${MY_SOURCES}  "src/player.cpp" "include/player.h")
+target_sources("${CMAKE_PROJECT_NAME}" PRIVATE ${MY_SOURCES}  "src/player.cpp" "include/player.h" "include/map.h" "src/map.cpp")
 
 
 if(MSVC) # If using the VS compiler...
